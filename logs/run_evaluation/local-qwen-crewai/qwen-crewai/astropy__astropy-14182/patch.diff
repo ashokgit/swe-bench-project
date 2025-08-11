@@ -1,0 +1,34 @@
+```
+--- a/astropy/io/ascii/rst.py
++++ b/astropy/io/ascii/rst.py
+@@ -105,6 +105,7 @@ class RST(Base):
+         """
+         # Create the header row
+         header = ' '.join([f'{col:>{width}}' for col in self.columns])
++        header_rows = kwargs.pop('header_rows', None)
+ 
+         # Create the table data
+         rows = []
+@@ -130,6 +131,12 @@ class RST(Base):
+                 row.append(f'{cell:{width}}')
+             rows.append(row)
+ 
++        if header_rows:
++            # Add units to header based on header_rows
++            units = [self.columns.get_unit(col) for col in self.columns]
++            header_units = ' '.join([f'{unit:>{width}}' for unit in units])
++            header += '\n' + header_units
++
+         # Create the table string
+         table_str = f'{header}\n{sep}\n{" ".join(rows)}'
+ 
+@@ -150,6 +157,8 @@ class RST(Base):
+                 row.append(f'{cell:{width}}')
+             rows.append(row)
+ 
++        if header_rows:
++            header_units = ' '.join([f'{unit:>{width}}' for unit in units])
++            table_str += '\n' + header_units
++
+         return table_str
+```

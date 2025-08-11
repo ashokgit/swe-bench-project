@@ -1,0 +1,3672 @@
+2025-08-11 12:17:38,923 - INFO - Environment image sweb.env.py.x86_64.428468730904ff6b4232aa:latest found for astropy__astropy-14182
+Building instance image sweb.eval.x86_64.astropy__astropy-14182:latest for astropy__astropy-14182
+2025-08-11 12:20:29,651 - INFO - Creating container for astropy__astropy-14182...
+2025-08-11 12:20:29,728 - INFO - Container for astropy__astropy-14182 created: 7f5ff7e9c74a24d0fcd613ac6a41b99285686663edc0f1bc201d684b54a1ca1a
+2025-08-11 12:20:29,853 - INFO - Container for astropy__astropy-14182 started: 7f5ff7e9c74a24d0fcd613ac6a41b99285686663edc0f1bc201d684b54a1ca1a
+2025-08-11 12:20:29,853 - INFO - Intermediate patch for astropy__astropy-14182 written to logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/patch.diff, now applying to container...
+2025-08-11 12:20:30,010 - INFO - Failed to apply patch to container: git apply --verbose
+2025-08-11 12:20:30,105 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2025-08-11 12:20:30,178 - INFO - Failed to apply patch to container: patch --batch --fuzz=5 -p1 -i
+2025-08-11 12:20:30,178 - INFO - >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: <exception str() failed>
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,201 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,202 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,203 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,204 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,205 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,206 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: <exception str() failed>
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,225 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,226 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,227 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,228 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,229 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-14182: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/rst.py
+Hunk #1 succeeded at 64 with fuzz 3 (offset -41 lines).
+Hunk #2 FAILED at 131.
+patch unexpectedly ends in middle of line
+patch: **** malformed patch at line 33:  
+
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-14182/run_instance.log) for more information.
+
+2025-08-11 12:20:30,230 - INFO - Attempting to stop container sweb.eval.astropy__astropy-14182.local-qwen-crewai...
+2025-08-11 12:20:45,342 - INFO - Attempting to remove container sweb.eval.astropy__astropy-14182.local-qwen-crewai...
+2025-08-11 12:20:45,350 - INFO - Container sweb.eval.astropy__astropy-14182.local-qwen-crewai removed.
+2025-08-11 12:20:45,350 - INFO - Attempting to remove image sweb.eval.x86_64.astropy__astropy-14182:latest...
+2025-08-11 12:20:45,410 - INFO - Image sweb.eval.x86_64.astropy__astropy-14182:latest removed.

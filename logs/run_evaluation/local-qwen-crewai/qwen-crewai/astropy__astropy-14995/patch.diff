@@ -1,0 +1,22 @@
+```diff
+--- a/astropy/nddata/core.py
++++ b/astropy/nddata/core.py
+@@ -1234,6 +1234,7 @@ class NDDataRef(NDData):
+                 mask = np.ones_like(data, dtype=bool)
+             elif isinstance(mask, NDDataRef):
+                 mask = mask.data
++            else:
++                mask = None
+ 
+         if output_mask is not None and handle_mask == 'and':
+             result.mask = self._handle_mask(
+@@ -1243,7 +1244,7 @@ class NDDataRef(NDData):
+                 other_data, other_mask=other_data,
+                 mask=self.data, other_mask=output_mask)
+         elif output_mask is not None and handle_mask == 'or':
+-            result.mask = self._handle_mask(
++            result.mask = np.bitwise_or(
+                 data, output_mask,
+                 data_other=other_data, other_mask=other_mask)
+         else:
+```

@@ -1,0 +1,1 @@
+{"instance_id": "astropy__astropy-12907", "model_name_or_path": "qwen-crewai", "model_patch": "--- a/astropy/modeling/separable.py\n+++ b/astropy/modeling/separable.py\n@@ -126,1 +126,3 @@\n+            if isinstance(model.components[i], CompoundModel) or isinstance(model.components[j], CompoundModel):\n+                matrix[i, j] = False\n             else:\n"}

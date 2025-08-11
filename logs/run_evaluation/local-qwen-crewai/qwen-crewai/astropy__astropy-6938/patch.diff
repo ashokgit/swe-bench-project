@@ -1,0 +1,11 @@
+```
+--- a/io/fitsrec.py
++++ b/io/fitsrec.py
+@@ -134,7 +134,8 @@ def replace_exponent_separator(format, output_field):
+         # Replace exponent separator in floating point numbers
+         if 'D' in format:
+             # Using replace method on chararray returns a copy, so we need to assign it back
+-            output_field.replace(encode_ascii('E'), encode_ascii('D'))
++            new_output = output_field.replace(encode_ascii('E'), encode_ascii('D'))
++            output_field = new_output
+```

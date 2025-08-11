@@ -1,0 +1,3355 @@
+2025-08-11 12:14:37,750 - INFO - Environment image sweb.env.py.x86_64.428468730904ff6b4232aa:latest found for astropy__astropy-12907
+Building instance image sweb.eval.x86_64.astropy__astropy-12907:latest for astropy__astropy-12907
+2025-08-11 12:17:23,187 - INFO - Creating container for astropy__astropy-12907...
+2025-08-11 12:17:23,225 - INFO - Container for astropy__astropy-12907 created: 8960c5568380b8865ea631d1743a329928e4cf7c8de3a70c177cb24017a5ced1
+2025-08-11 12:17:23,350 - INFO - Container for astropy__astropy-12907 started: 8960c5568380b8865ea631d1743a329928e4cf7c8de3a70c177cb24017a5ced1
+2025-08-11 12:17:23,350 - INFO - Intermediate patch for astropy__astropy-12907 written to logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/patch.diff, now applying to container...
+2025-08-11 12:17:23,521 - INFO - Failed to apply patch to container: git apply --verbose
+2025-08-11 12:17:23,613 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2025-08-11 12:17:23,692 - INFO - Failed to apply patch to container: patch --batch --fuzz=5 -p1 -i
+2025-08-11 12:17:23,692 - INFO - >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+2025-08-11 12:17:23,713 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: <exception str() failed>
+
+2025-08-11 12:17:23,713 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,713 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,713 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,713 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,714 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,715 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,716 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,717 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,718 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,735 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: <exception str() failed>
+
+2025-08-11 12:17:23,735 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,735 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,735 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,736 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,737 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,738 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,739 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,740 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Traceback (most recent call last):
+  File "/Users/ashokpoudel/swe-bench-project/SWE-bench/swebench/harness/run_evaluation.py", line 171, in run_instance
+    raise EvaluationError(
+swebench.harness.utils.EvaluationError: astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file astropy/modeling/separable.py
+Hunk #1 FAILED at 230.
+patch unexpectedly ends in middle of line
+1 out of 1 hunk FAILED -- saving rejects to file astropy/modeling/separable.py.rej
+patch unexpectedly ends in middle of line
+
+Check (logs/run_evaluation/local-qwen-crewai/qwen-crewai/astropy__astropy-12907/run_instance.log) for more information.
+
+2025-08-11 12:17:23,741 - INFO - Attempting to stop container sweb.eval.astropy__astropy-12907.local-qwen-crewai...
+2025-08-11 12:17:38,855 - INFO - Attempting to remove container sweb.eval.astropy__astropy-12907.local-qwen-crewai...
+2025-08-11 12:17:38,864 - INFO - Container sweb.eval.astropy__astropy-12907.local-qwen-crewai removed.
+2025-08-11 12:17:38,864 - INFO - Attempting to remove image sweb.eval.x86_64.astropy__astropy-12907:latest...
+2025-08-11 12:17:38,917 - INFO - Image sweb.eval.x86_64.astropy__astropy-12907:latest removed.

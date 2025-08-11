@@ -1,0 +1,13 @@
+```diff
+--- a/astropy/io/ascii/qdp.py
++++ b/astropy/io/ascii/qdp.py
+@@ -123,7 +123,7 @@ class QDPParser(BaseParser):
+                 if line.startswith('READ'):
+                     # Assuming the format is READ serr x y
+                     if len(words) != 5:
+-                        raise ValueError(f'Unrecognized QDP line: {line}')
++                        continue
+                     table_id = words[1]
+                     err_type = words[2]
+                     x_col = int(words[3])
+```
