@@ -7,8 +7,9 @@ from pathlib import Path
 
 from datasets import load_dataset
 from typing import List, Optional
+import re
 
-from swebench.harness.utils import extract_minimal_patch
+from swebench.harness.utils import extract_minimal_patch, get_repo_file
 from swebench.inference.make_datasets.utils import extract_diff
 
 
@@ -61,6 +62,36 @@ def main(
                 text = str(raw)
         diff_only = extract_diff(text or "") or ""
         cleaned = extract_minimal_patch(diff_only) if diff_only else ""
+
+        # If we got a diff but it may not apply, try a second anchored pass using exact file contents
+        def _parse_first_path(d: str) -> Optional[str]:
+            # Look for --- a/<path> header
+            m = re.search(r"^---\s+a/(.+)$", d, flags=re.MULTILINE)
+            return m.group(1).strip() if m else None
+
+        if cleaned:
+            path = _parse_first_path(cleaned)
+            repo = item.get("repo")
+            base_commit = item.get("base_commit")
+            if path and repo and base_commit:
+                current = get_repo_file(repo, base_commit, path)
+                if current:
+                    anchored_ps = (
+                        f"{problem_statement}\n\n"
+                        f"Here is the current content of the file {path} at commit {base_commit} in {repo}.\n"
+                        f"Provide ONLY a unified diff relative to this exact content. No markdown fences.\n"
+                        f"<file path=\"{path}\">\n{current}\n</file>\n"
+                    )
+                    try:
+                        raw2 = solve_task(problem_statement=anchored_ps)
+                        text2 = raw2 if isinstance(raw2, str) else str(raw2)
+                        diff2 = extract_diff(text2 or "") or ""
+                        cleaned2 = extract_minimal_patch(diff2) if diff2 else ""
+                        if cleaned2:
+                            cleaned = cleaned2
+                    except Exception as e:
+                        print(f"Anchored pass failed for {instance_id}: {e}")
+
         cleaned = cleaned.rstrip("\n") + "\n" if cleaned is not None else ""
         return {
             "instance_id": instance_id,

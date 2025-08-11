@@ -1,0 +1,305 @@
+2025-08-11 15:30:29,200 - INFO - Building image sweb.env.py.x86_64.1f92e6d7cef88badc4f744:latest
+Using dockerfile:
+FROM --platform=linux/x86_64 sweb.base.py.x86_64:latest
+
+COPY ./setup_env.sh /root/
+RUN sed -i -e 's/\r$//' /root/setup_env.sh
+RUN chmod +x /root/setup_env.sh
+RUN /bin/bash -c "source ~/.bashrc && /root/setup_env.sh"
+
+WORKDIR /testbed/
+
+# Automatically activate the testbed environment
+RUN echo "source /opt/miniconda3/etc/profile.d/conda.sh && conda activate testbed" > /root/.bashrc
+
+Adding (1) setup scripts to image build repo
+2025-08-11 15:30:29,200 - INFO - [SETUP SCRIPT] setup_env.sh:
+#!/bin/bash
+set -euxo pipefail
+source /opt/miniconda3/bin/activate
+conda create -n testbed python=3.9 pytest -y
+conda activate testbed
+
+2025-08-11 15:30:29,201 - INFO - Building docker image sweb.env.py.x86_64.1f92e6d7cef88badc4f744:latest in logs/build_images/env/sweb.env.py.x86_64.1f92e6d7cef88badc4f744__latest with platform linux/x86_64
+2025-08-11 15:30:29,335 - INFO - Step 1/7 : FROM --platform=linux/x86_64 sweb.base.py.x86_64:latest
+2025-08-11 15:30:29,336 - INFO - 
+2025-08-11 15:30:29,336 - INFO - ---> 8d7f894aab64
+2025-08-11 15:30:29,336 - INFO - Step 2/7 : COPY ./setup_env.sh /root/
+2025-08-11 15:30:29,336 - INFO - 
+2025-08-11 15:30:29,354 - INFO - ---> b6a39d0db5c7
+2025-08-11 15:30:29,355 - INFO - Step 3/7 : RUN sed -i -e 's/\r$//' /root/setup_env.sh
+2025-08-11 15:30:29,355 - INFO - 
+2025-08-11 15:30:29,388 - INFO - ---> [Warning] The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+2025-08-11 15:30:29,388 - INFO - ---> Running in c49b409d9946
+2025-08-11 15:30:29,740 - INFO - ---> Removed intermediate container c49b409d9946
+2025-08-11 15:30:29,740 - INFO - ---> 48fd3a437ffe
+2025-08-11 15:30:29,740 - INFO - Step 4/7 : RUN chmod +x /root/setup_env.sh
+2025-08-11 15:30:29,740 - INFO - 
+2025-08-11 15:30:29,768 - INFO - ---> [Warning] The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+2025-08-11 15:30:29,768 - INFO - ---> Running in 36aab0f9103d
+2025-08-11 15:30:30,036 - INFO - ---> Removed intermediate container 36aab0f9103d
+2025-08-11 15:30:30,036 - INFO - ---> 89928509e03c
+2025-08-11 15:30:30,036 - INFO - Step 5/7 : RUN /bin/bash -c "source ~/.bashrc && /root/setup_env.sh"
+2025-08-11 15:30:30,036 - INFO - 
+2025-08-11 15:30:30,059 - INFO - ---> [Warning] The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+2025-08-11 15:30:30,059 - INFO - ---> Running in 22271d456031
+2025-08-11 15:30:30,294 - INFO - + source /opt/miniconda3/bin/activate
+2025-08-11 15:30:30,296 - INFO - ++ _CONDA_ROOT=/opt/miniconda3
+2025-08-11 15:30:30,297 - INFO - ++ . /opt/miniconda3/etc/profile.d/conda.sh
+2025-08-11 15:30:30,299 - INFO - +++ export CONDA_EXE=/opt/miniconda3/bin/conda
+2025-08-11 15:30:30,299 - INFO - +++ CONDA_EXE=/opt/miniconda3/bin/conda
+2025-08-11 15:30:30,299 - INFO - +++ export _CE_M=
++++ _CE_M=
+2025-08-11 15:30:30,299 - INFO - +++ export _CE_CONDA=
++++ _CE_CONDA=
+2025-08-11 15:30:30,299 - INFO - +++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+2025-08-11 15:30:30,305 - INFO - +++ '[' -z '' ']'
+2025-08-11 15:30:30,306 - INFO - +++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
+2025-08-11 15:30:30,307 - INFO - +++ '[' -n '' ']'
+2025-08-11 15:30:30,310 - INFO - +++++ dirname /opt/miniconda3/bin/conda
+2025-08-11 15:30:30,329 - INFO - ++++ dirname /opt/miniconda3/bin
+2025-08-11 15:30:30,349 - INFO - +++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
+2025-08-11 15:30:30,349 - INFO - +++ '[' -z '' ']'
++++ PS1=
+2025-08-11 15:30:30,350 - INFO - ++ conda activate
+2025-08-11 15:30:30,350 - INFO - ++ local cmd=activate
+2025-08-11 15:30:30,351 - INFO - ++ case "$cmd" in
+2025-08-11 15:30:30,352 - INFO - ++ __conda_activate activate
+2025-08-11 15:30:30,352 - INFO - ++ '[' -n '' ']'
+++ local ask_conda
+2025-08-11 15:30:30,353 - INFO - +++ PS1=
++++ __conda_exe shell.posix activate
+2025-08-11 15:30:30,355 - INFO - +++ /opt/miniconda3/bin/conda shell.posix activate
+2025-08-11 15:30:30,809 - INFO - ++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+2025-08-11 15:30:30,810 - INFO - +++ PS1='(base) '
+2025-08-11 15:30:30,810 - INFO - +++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+2025-08-11 15:30:30,810 - INFO - +++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
+2025-08-11 15:30:30,810 - INFO - +++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
+2025-08-11 15:30:30,810 - INFO - +++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+2025-08-11 15:30:30,811 - INFO - ++ '[' -n '' ']'
+++ '[' -n '' ']'
+2025-08-11 15:30:30,811 - INFO - ++ hash -r
+2025-08-11 15:30:30,812 - INFO - + conda create -n testbed python=3.9 pytest -y
++ local cmd=create
++ case "$cmd" in
+2025-08-11 15:30:30,812 - INFO - + __conda_exe create -n testbed python=3.9 pytest -y
+2025-08-11 15:30:30,814 - INFO - + /opt/miniconda3/bin/conda create -n testbed python=3.9 pytest -y
+2025-08-11 15:30:32,200 - INFO - Channels:
+ - defaults
+ - conda-forge
+Platform: linux-64
+Collecting package metadata (repodata.json): ...working...
+2025-08-11 15:31:22,776 - INFO - done
+Solving environment: ...working...
+2025-08-11 15:31:26,285 - INFO - done
+2025-08-11 15:31:31,116 - INFO - ## Package Plan ##
+
+  environment location: /opt/miniconda3/envs/testbed
+
+  added / updated specs:
+    - pytest
+    - python=3.9
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    bzip2-1.0.8                |       h5eee18b_6         262 KB
+    ca-certificates-2025.7.15  |       h06a4308_0         126 KB
+    exceptiongroup-1.2.0       |   py39h06a4308_0          29 KB
+    expat-2.7.1                |       h6a678d5_0         182 KB
+    iniconfig-2.1.0            |   py39h06a4308_0          19 KB
+    ld_impl_linux-64-2.40      |       h12ee557_0         710 KB
+    libffi-3.4.4               |       h6a678d5_1         141 KB
+    libxcb-1.17.0              |       h9b100fa_0         430 KB
+    ncurses-6.5                |       h7934f7d_0         1.1 MB
+    openssl-3.0.17             |       h5eee18b_0         5.2 MB
+    packaging-25.0             |   py39h06a4308_0         172 KB
+    pip-25.1                   |     pyhc872135_2         1.3 MB
+    pluggy-1.5.0               |   py39h06a4308_0          37 KB
+    pthread-stubs-0.3          |       h0ce48e5_1           5 KB
+    pygments-2.19.1            |   py39h06a4308_0         1.9 MB
+    pytest-8.4.1               |   py39h06a4308_0         1.1 MB
+    python-3.9.23              |       he99959a_0        24.7 MB
+    readline-8.3               |       hc2a1206_0         471 KB
+    setuptools-78.1.1          |   py39h06a4308_0         1.7 MB
+    sqlite-3.50.2              |       hb25bd0a_1         1.1 MB
+    tk-8.6.14                  |       h993c535_1         3.4 MB
+    tomli-2.2.1                |   py39h06a4308_0          29 KB
+    tzdata-2025b               |       h04d1e81_0         116 KB
+    wheel-0.45.1               |   py39h06a4308_0         114 KB
+    xorg-libx11-1.8.12         |       h9b100fa_1         895 KB
+    xorg-libxau-1.0.12         |       h9b100fa_0          13 KB
+    xorg-libxdmcp-1.1.5        |       h9b100fa_0          19 KB
+    xorg-xorgproto-2024.1      |       h5eee18b_1         580 KB
+    xz-5.6.4                   |       h5eee18b_1         567 KB
+    zlib-1.2.13                |       h5eee18b_1         111 KB
+    ------------------------------------------------------------
+                                           Total:        46.4 MB
+
+The following NEW packages will be INSTALLED:
+
+  _libgcc_mutex      pkgs/main/linux-64::_libgcc_mutex-0.1-main 
+  _openmp_mutex      pkgs/main/linux-64::_openmp_mutex-5.1-1_gnu 
+  bzip2              pkgs/main/linux-64::bzip2-1.0.8-h5eee18b_6 
+  ca-certificates    pkgs/main/linux-64::ca-certificates-2025.7.15-h06a4308_0 
+  exceptiongroup     pkgs/main/linux-64::exceptiongroup-1.2.0-py39h06a4308_0 
+  expat              pkgs/main/linux-64::expat-2.7.1-h6a678d5_0 
+  iniconfig          pkgs/main/linux-64::iniconfig-2.1.0-py39h06a4308_0 
+  ld_impl_linux-64   pkgs/main/linux-64::ld_impl_linux-64-2.40-h12ee557_0 
+  libffi             pkgs/main/linux-64::libffi-3.4.4-h6a678d5_1 
+  libgcc-ng          pkgs/main/linux-64::libgcc-ng-11.2.0-h1234567_1 
+  libgomp            pkgs/main/linux-64::libgomp-11.2.0-h1234567_1 
+  libstdcxx-ng       pkgs/main/linux-64::libstdcxx-ng-11.2.0-h1234567_1 
+  libxcb             pkgs/main/linux-64::libxcb-1.17.0-h9b100fa_0 
+  ncurses            pkgs/main/linux-64::ncurses-6.5-h7934f7d_0 
+  openssl            pkgs/main/linux-64::openssl-3.0.17-h5eee18b_0 
+  packaging          pkgs/main/linux-64::packaging-25.0-py39h06a4308_0 
+  pip                pkgs/main/noarch::pip-25.1-pyhc872135_2 
+  pluggy             pkgs/main/linux-64::pluggy-1.5.0-py39h06a4308_0 
+  pthread-stubs      pkgs/main/linux-64::pthread-stubs-0.3-h0ce48e5_1 
+  pygments           pkgs/main/linux-64::pygments-2.19.1-py39h06a4308_0 
+  pytest             pkgs/main/linux-64::pytest-8.4.1-py39h06a4308_0 
+  python             pkgs/main/linux-64::python-3.9.23-he99959a_0 
+  readline           pkgs/main/linux-64::readline-8.3-hc2a1206_0 
+  setuptools         pkgs/main/linux-64::setuptools-78.1.1-py39h06a4308_0 
+  sqlite             pkgs/main/linux-64::sqlite-3.50.2-hb25bd0a_1 
+  tk                 pkgs/main/linux-64::tk-8.6.14-h993c535_1 
+  tomli              pkgs/main/linux-64::tomli-2.2.1-py39h06a4308_0 
+  tzdata             pkgs/main/noarch::tzdata-2025b-h04d1e81_0 
+  wheel              pkgs/main/linux-64::wheel-0.45.1-py39h06a4308_0 
+  xorg-libx11        pkgs/main/linux-64::xorg-libx11-1.8.12-h9b100fa_1 
+  xorg-libxau        pkgs/main/linux-64::xorg-libxau-1.0.12-h9b100fa_0 
+  xorg-libxdmcp      pkgs/main/linux-64::xorg-libxdmcp-1.1.5-h9b100fa_0 
+  xorg-xorgproto     pkgs/main/linux-64::xorg-xorgproto-2024.1-h5eee18b_1 
+  xz                 pkgs/main/linux-64::xz-5.6.4-h5eee18b_1 
+  zlib               pkgs/main/linux-64::zlib-1.2.13-h5eee18b_1 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working...
+2025-08-11 15:31:31,353 - INFO - done
+Verifying transaction: ...working...
+2025-08-11 15:31:32,986 - INFO - done
+2025-08-11 15:31:32,988 - INFO - Executing transaction: ...working...
+2025-08-11 15:31:35,141 - INFO - done
+2025-08-11 15:31:35,155 - INFO - #
+# To activate this environment, use
+#
+#     $ conda activate testbed
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+2025-08-11 15:31:35,238 - INFO - + conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
+2025-08-11 15:31:35,238 - INFO - + '[' -n '' ']'
++ local ask_conda
+2025-08-11 15:31:35,240 - INFO - ++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+2025-08-11 15:31:35,240 - INFO - ++ /opt/miniconda3/bin/conda shell.posix activate testbed
+2025-08-11 15:31:35,460 - INFO - + ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+2025-08-11 15:31:35,460 - INFO - ++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+2025-08-11 15:31:35,460 - INFO - ++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+2025-08-11 15:31:35,460 - INFO - ++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
+2025-08-11 15:31:35,461 - INFO - + '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
+2025-08-11 15:31:44,976 - INFO - ---> Removed intermediate container 22271d456031
+2025-08-11 15:31:44,978 - INFO - ---> e93c0c539be1
+2025-08-11 15:31:44,979 - INFO - Step 6/7 : WORKDIR /testbed/
+2025-08-11 15:31:44,979 - INFO - 
+2025-08-11 15:31:45,016 - INFO - ---> [Warning] The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+2025-08-11 15:31:45,017 - INFO - ---> Running in 42cc893f4784
+2025-08-11 15:31:45,047 - INFO - ---> Removed intermediate container 42cc893f4784
+2025-08-11 15:31:45,047 - INFO - ---> 3c06f0b5f36a
+2025-08-11 15:31:45,047 - INFO - Step 7/7 : RUN echo "source /opt/miniconda3/etc/profile.d/conda.sh && conda activate testbed" > /root/.bashrc
+2025-08-11 15:31:45,047 - INFO - 
+2025-08-11 15:31:45,067 - INFO - ---> [Warning] The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+2025-08-11 15:31:45,067 - INFO - ---> Running in 29d14b22ccb2
+2025-08-11 15:31:45,354 - INFO - ---> Removed intermediate container 29d14b22ccb2
+2025-08-11 15:31:45,354 - INFO - ---> e383f44511b0
+2025-08-11 15:31:45,354 - INFO - Successfully built e383f44511b0
+2025-08-11 15:31:45,357 - INFO - Successfully tagged sweb.env.py.x86_64.1f92e6d7cef88badc4f744:latest
+2025-08-11 15:31:45,358 - INFO - Image built successfully!

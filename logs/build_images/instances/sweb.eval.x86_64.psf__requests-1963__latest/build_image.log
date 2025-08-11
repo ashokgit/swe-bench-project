@@ -1,0 +1,212 @@
+2025-08-11 15:39:49,789 - INFO - Building image sweb.eval.x86_64.psf__requests-1963:latest
+Using dockerfile:
+FROM --platform=linux/x86_64 sweb.env.py.x86_64.1f92e6d7cef88badc4f744:latest
+
+COPY ./setup_repo.sh /root/
+RUN sed -i -e 's/\r$//' /root/setup_repo.sh
+RUN /bin/bash /root/setup_repo.sh
+
+WORKDIR /testbed/
+
+Adding (1) setup scripts to image build repo
+2025-08-11 15:39:49,789 - INFO - [SETUP SCRIPT] setup_repo.sh:
+#!/bin/bash
+set -euxo pipefail
+git clone -o origin https://github.com/psf/requests /testbed
+chmod -R 777 /testbed
+cd /testbed
+git reset --hard 110048f9837f8441ea536804115e80b69f400277
+git remote remove origin
+source /opt/miniconda3/bin/activate
+conda activate testbed
+echo "Current environment: $CONDA_DEFAULT_ENV"
+python -m pip install .
+git config --global user.email setup@swebench.config
+git config --global user.name SWE-bench
+git commit --allow-empty -am SWE-bench
+
+2025-08-11 15:39:49,789 - INFO - Building docker image sweb.eval.x86_64.psf__requests-1963:latest in logs/build_images/instances/sweb.eval.x86_64.psf__requests-1963__latest with platform linux/x86_64
+2025-08-11 15:39:49,919 - INFO - Step 1/5 : FROM --platform=linux/x86_64 sweb.env.py.x86_64.1f92e6d7cef88badc4f744:latest
+2025-08-11 15:39:49,920 - INFO - 
+2025-08-11 15:39:49,920 - INFO - ---> e383f44511b0
+2025-08-11 15:39:49,920 - INFO - Step 2/5 : COPY ./setup_repo.sh /root/
+2025-08-11 15:39:49,920 - INFO - 
+2025-08-11 15:39:49,944 - INFO - ---> 92fc1ad92d05
+2025-08-11 15:39:49,945 - INFO - Step 3/5 : RUN sed -i -e 's/\r$//' /root/setup_repo.sh
+2025-08-11 15:39:49,945 - INFO - 
+2025-08-11 15:39:49,985 - INFO - ---> [Warning] The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+2025-08-11 15:39:49,985 - INFO - ---> Running in fc1b5f3b86f8
+2025-08-11 15:39:50,304 - INFO - ---> Removed intermediate container fc1b5f3b86f8
+2025-08-11 15:39:50,304 - INFO - ---> a41abbad2294
+2025-08-11 15:39:50,304 - INFO - Step 4/5 : RUN /bin/bash /root/setup_repo.sh
+2025-08-11 15:39:50,304 - INFO - 
+2025-08-11 15:39:50,328 - INFO - ---> [Warning] The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+2025-08-11 15:39:50,329 - INFO - ---> Running in f24721218c02
+2025-08-11 15:39:50,506 - INFO - + git clone -o origin https://github.com/psf/requests /testbed
+2025-08-11 15:39:50,545 - INFO - Cloning into '/testbed'...
+2025-08-11 15:39:53,647 - INFO - + chmod -R 777 /testbed
+2025-08-11 15:39:53,670 - INFO - + cd /testbed
+2025-08-11 15:39:53,671 - INFO - + git reset --hard 110048f9837f8441ea536804115e80b69f400277
+2025-08-11 15:39:53,771 - INFO - HEAD is now at 110048f9 Merge pull request #1916 from schlamar/accept-encoding
+2025-08-11 15:39:53,772 - INFO - + git remote remove origin
+2025-08-11 15:39:53,818 - INFO - + source /opt/miniconda3/bin/activate
+2025-08-11 15:39:53,820 - INFO - ++ _CONDA_ROOT=/opt/miniconda3
+2025-08-11 15:39:53,820 - INFO - ++ . /opt/miniconda3/etc/profile.d/conda.sh
+2025-08-11 15:39:53,822 - INFO - +++ export CONDA_EXE=/opt/miniconda3/bin/conda
+2025-08-11 15:39:53,822 - INFO - +++ CONDA_EXE=/opt/miniconda3/bin/conda
+2025-08-11 15:39:53,822 - INFO - +++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
+2025-08-11 15:39:53,822 - INFO - +++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+2025-08-11 15:39:53,826 - INFO - +++ '[' -z '' ']'
+2025-08-11 15:39:53,827 - INFO - +++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
+2025-08-11 15:39:53,827 - INFO - +++ '[' -n '' ']'
+2025-08-11 15:39:53,829 - INFO - +++++ dirname /opt/miniconda3/bin/conda
+2025-08-11 15:39:53,845 - INFO - ++++ dirname /opt/miniconda3/bin
+2025-08-11 15:39:53,862 - INFO - +++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+2025-08-11 15:39:53,862 - INFO - +++ export PATH
+2025-08-11 15:39:53,862 - INFO - +++ '[' -z '' ']'
++++ PS1=
+2025-08-11 15:39:53,862 - INFO - ++ conda activate
+2025-08-11 15:39:53,863 - INFO - ++ local cmd=activate
+2025-08-11 15:39:53,863 - INFO - ++ case "$cmd" in
+2025-08-11 15:39:53,864 - INFO - ++ __conda_activate activate
+2025-08-11 15:39:53,864 - INFO - ++ '[' -n '' ']'
+++ local ask_conda
+2025-08-11 15:39:53,865 - INFO - +++ PS1=
++++ __conda_exe shell.posix activate
+2025-08-11 15:39:53,866 - INFO - +++ /opt/miniconda3/bin/conda shell.posix activate
+2025-08-11 15:39:54,239 - INFO - ++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+2025-08-11 15:39:54,239 - INFO - +++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+2025-08-11 15:39:54,239 - INFO - +++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
+2025-08-11 15:39:54,239 - INFO - +++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
+2025-08-11 15:39:54,239 - INFO - +++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+2025-08-11 15:39:54,239 - INFO - ++ __conda_hashr
+2025-08-11 15:39:54,239 - INFO - ++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+2025-08-11 15:39:54,239 - INFO - + conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
+2025-08-11 15:39:54,239 - INFO - + '[' -n '' ']'
++ local ask_conda
+2025-08-11 15:39:54,241 - INFO - ++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+2025-08-11 15:39:54,242 - INFO - ++ /opt/miniconda3/bin/conda shell.posix activate testbed
+2025-08-11 15:39:54,552 - INFO - + ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ echo 'Current environment: testbed'
+2025-08-11 15:39:54,552 - INFO - + python -m pip install .
+2025-08-11 15:39:54,552 - INFO - Current environment: testbed
+2025-08-11 15:39:55,336 - INFO - Processing /testbed
+2025-08-11 15:39:55,339 - INFO - Preparing metadata (setup.py): started
+2025-08-11 15:39:55,801 - INFO - Preparing metadata (setup.py): finished with status 'done'
+2025-08-11 15:39:55,810 - INFO - Building wheels for collected packages: requests
+2025-08-11 15:39:55,811 - INFO - DEPRECATION: Building 'requests' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'requests'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+2025-08-11 15:39:55,812 - INFO - Building wheel for requests (setup.py): started
+2025-08-11 15:39:56,332 - INFO - Building wheel for requests (setup.py): finished with status 'done'
+2025-08-11 15:39:56,335 - INFO - Created wheel for requests: filename=requests-2.3.0-py2.py3-none-any.whl size=441641 sha256=ed6e125e749a93b69524004ed2e28bc62dbe462e9e1ab70dc514f538e6b48804
+2025-08-11 15:39:56,335 - INFO - Stored in directory: /tmp/pip-ephem-wheel-cache-b0q6n9s0/wheels/7d/66/67/70d1ee2124ccf21d601c352e25cdca10f611f7c8b3f9ffb9e4
+2025-08-11 15:39:56,346 - INFO - Successfully built requests
+2025-08-11 15:39:56,369 - INFO - Installing collected packages: requests
+2025-08-11 15:39:56,572 - INFO - Successfully installed requests-2.3.0
+2025-08-11 15:39:56,572 - INFO - WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+2025-08-11 15:39:56,884 - INFO - + git config --global user.email setup@swebench.config
+2025-08-11 15:39:56,922 - INFO - + git config --global user.name SWE-bench
+2025-08-11 15:39:56,961 - INFO - + git commit --allow-empty -am SWE-bench
+2025-08-11 15:39:57,096 - INFO - [main
+2025-08-11 15:39:57,098 - INFO - ce29650d] SWE-bench
+2025-08-11 15:39:57,480 - INFO - ---> Removed intermediate container f24721218c02
+2025-08-11 15:39:57,480 - INFO - ---> 8a7f8e8c8a42
+2025-08-11 15:39:57,480 - INFO - Step 5/5 : WORKDIR /testbed/
+2025-08-11 15:39:57,480 - INFO - 
+2025-08-11 15:39:57,504 - INFO - ---> [Warning] The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+2025-08-11 15:39:57,504 - INFO - ---> Running in 2b2db6bc44a1
+2025-08-11 15:39:57,533 - INFO - ---> Removed intermediate container 2b2db6bc44a1
+2025-08-11 15:39:57,533 - INFO - ---> d6e084d7cc69
+2025-08-11 15:39:57,533 - INFO - Successfully built d6e084d7cc69
+2025-08-11 15:39:57,536 - INFO - Successfully tagged sweb.eval.x86_64.psf__requests-1963:latest
+2025-08-11 15:39:57,537 - INFO - Image built successfully!

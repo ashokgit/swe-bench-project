@@ -1,0 +1,12 @@
+--- a/requests/sessions.py
++++ b/requests/sessions.py
+@@ -139,2 +139,2 @@
+-            method = req.method
++            method = prepared_request.method
+ 
+@@ -194,1 +194,2 @@
++                prepared_request.body = None
+                 if 'Content-Length' in prepared_request.headers:
+@@ -201,2 +202,1 @@
+-                prepared_request.body = None
+                 del headers['Cookie']

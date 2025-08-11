@@ -2,23 +2,38 @@
 import os
 from crewai import Agent, Task, Crew
 try:
-    # Preferred modern import
     from langchain_ollama import ChatOllama  # type: ignore
 except Exception:
-    # Fallback for older setups
     from langchain_community.chat_models import ChatOllama  # type: ignore
+try:
+    from langchain_openai import ChatOpenAI  # type: ignore
+except Exception:
+    ChatOpenAI = None  # type: ignore
 from dotenv import load_dotenv
 
 # Load environment variables from your .env file
 load_dotenv()
 
-# Set up the connection to your local Ollama model
-# This uses the MODEL_NAME from your .env file
-# Make sure your Ollama application is running!
-ollama_llm = ChatOllama(
-    model=os.getenv("MODEL_NAME"),
-    base_url=os.getenv("API_BASE")
-)
+def _make_llm():
+    model_name = os.getenv("MODEL_NAME", "").strip()
+    api_base = os.getenv("API_BASE", "").strip()
+    api_key = os.getenv("OPENAI_API_KEY") or os.getenv("API_KEY")
+    if model_name.lower().startswith("openai/") and ChatOpenAI is not None:
+        openai_model = model_name.split("/", 1)[1]
+        if api_key and not os.getenv("OPENAI_API_KEY"):
+            os.environ["OPENAI_API_KEY"] = api_key
+        return ChatOpenAI(
+            model=openai_model,
+            base_url=api_base if api_base else None,
+            temperature=0.2,
+        )
+    # Default to Ollama
+    return ChatOllama(
+        model=model_name,
+        base_url=api_base if api_base else None,
+    )
+
+llm = _make_llm()
 
 # This is the main function that SWE-bench's harness will call.
 # It MUST be named exactly like this and accept these arguments.
@@ -53,7 +68,7 @@ def solve_task(problem_statement: str, **kwargs) -> str:
             "to quickly understand complex codebases and provide high-quality bug fixes. You are a master "
             "of creating precise, production-ready code patches in the unified diff format."
         ),
-        llm=ollama_llm,
+        llm=llm,
         verbose=True,
         allow_delegation=False,
     )
